@@ -1,0 +1,11 @@
+# Backend
+/backend/node_modules
+/backend/package-lock.json
+
+# Frontend (backup — Vite's .gitignore also handles these)
+frontend/node_modules
+frontend/package-lock.json
+frontend/dist
+
+# Environment variables
+.env*
